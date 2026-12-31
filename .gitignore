@@ -1,0 +1,8 @@
+# build output
+*.exe
+*.zip
+
+# never commit keys or personal settings
+*.nexus
+*.oauth
+settings.txt*

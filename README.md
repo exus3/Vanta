@@ -2,8 +2,6 @@
 
 A graphical server browser, launcher and mod manager for the San Andreas Multiplayer client modification, written in C# for Windows. Made by Winchester for [exuse](https://github.com/exus3).
 
-![Screenshot](screenshot.png)
-
 SA-MP is a client modification and server for Grand Theft Auto: San Andreas (2004) that adds multiplayer, with custom gamemodes such as roleplay, PVP, racing and stunt driving. [open.mp](https://open.mp) is an open-source reimplementation that keeps this multiplayer scene going. Vanta brings the server browser, single player and your mods together in one window.
 
 > **Status:** early version, see [Project status](#project-status).
@@ -14,6 +12,7 @@ SA-MP is a client modification and server for Grand Theft Auto: San Andreas (200
 - **Sorting and filters:** by players, ping or language; not full, not empty, no password
 - **Single player:** start the original game
 - **Mods:** browse and search GTA San Andreas mods from [Nexus Mods](https://www.nexusmods.com/games/gtasanandreas), open a mod's page, install downloaded files, and turn mods on or off
+- **Scripts and saves:** install CLEO scripts and save games
 - **Themes:** Light, Dark and two high-contrast themes
 - **30 languages** (translations are partial and may contain mistakes)
 - **Options:** interface scale, animations, auto refresh, fullscreen and more
@@ -73,7 +72,7 @@ Open **Single player** and click **Play**.
 1. The first time you open Vanta, it offers to install [Mod Loader](https://github.com/thelink2012/modloader/releases) and [CLEO Redux](https://github.com/cleolibrary/CLEO-Redux/releases) from their official GitHub pages. You also need an ASI Loader.
 2. Open **Mods** and click a mod to see its page on Nexus Mods.
 3. Download the file on Nexus Mods.
-4. In Vanta, click **Add file** and choose the download (`.zip`, `.7z`, `.rar`, `.cs`, `.cleo`, `.asi`, `.fxt` or a `.b` save). CLEO scripts also need CLEO. Saves go into an empty slot in your GTA San Andreas User Files folder.
+4. In Vanta, click **Install downloaded mod** (or **Add file**) and choose the download (`.zip`, `.7z`, `.rar`, `.cs`, `.cleo`, `.asi`, `.fxt` or a `.b` save). CLEO scripts also need CLEO. Saves go into an empty slot in your GTA San Andreas User Files folder.
 5. Open **My mods** to turn mods on or off, or remove them.
 
 Mods can crash SA-MP or get you banned on some servers. Check the server's rules and only install mods you trust. Keeping a separate copy of the game for mods is a good idea.
@@ -105,6 +104,8 @@ Your settings and favorites are saved in `%AppData%\SampLauncher`. Delete that f
 2. Double-click `build.bat`. It uses the C# compiler that comes with Windows.
 3. `Vanta.exe` appears in the same folder.
 
+Every push is also compiled by GitHub Actions, see the **Actions** tab. The source code is in [`src`](src).
+
 ## How it was made
 
 | Part | Used |
@@ -117,6 +118,7 @@ Your settings and favorites are saved in `%AppData%\SampLauncher`. Delete that f
 | Saved passwords | Windows Data Protection (DPAPI) |
 | Compilers | Mono `mcs`, or the .NET Framework `csc` |
 
+The code was written with the help of **Claude**, an AI assistant by Anthropic.
 
 ## Project status
 

@@ -1,0 +1,22 @@
+name: Build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile Vanta.exe
+        run: '& "$env:WINDIR\Microsoft.NET\Framework\v4.0.30319\csc.exe" "@build.rsp"'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Vanta
+          path: Vanta.exe
+          if-no-files-found: error
