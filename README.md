@@ -118,8 +118,6 @@ Every push is also compiled by GitHub Actions, see the **Actions** tab. The sour
 | Saved passwords | Windows Data Protection (DPAPI) |
 | Compilers | Mono `mcs`, or the .NET Framework `csc` |
 
-The code was written with the help of **Claude**, an AI assistant by Anthropic.
-
 ## Project status
 
 Vanta is an early version and has had little testing.
